@@ -10,7 +10,9 @@ In the preprocessing step, I **assume** that: the 3M yield is a good proxy for s
 
 The files **preprocessing.py** and **utils_gan.py** contain the main functions to perform PCA and Kalman filtering by market regimes, and the cGAN architecture useful for trianing the model, respectively. The notebook cGAN_yield_pipeline_EM is written for execution purposes and so can be used to obtain/show the results ofthe analysis. 
 
-The yield curve scenarios obtained as an example for a specific market regime (0 in this case which can be intended as a bullish state), with the corresponding distributions over different maturities, are plotted using boxplots - see figure mcyield.png for the output
+Yield curve scenarios obtained as an example for a specific market regime (0 in this case which can be intended as a bullish state), with the corresponding distributions over different maturities, are below
+![Yield curve scenarios](mcyield.png)
+
 
 A preliminary check to evaluate if the GAN is learning well in the latent PCA domain (which is the space, by assusmption, where we are training the cGAN) is to compare the shape of the GAN geenrated yield curve scenarios with the real/true curves after applying scaler+PCA+inverse transform. If they are similar then the prosposed GAN learns well in the latent PCA space. 
 
